@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VinaOS</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500&family=Open+Sans:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="boot">VinaOS<i></i></div>
+  <main id="icons"></main>
+  <div id="windows"></div>
+  <nav id="menu"></nav>
+
+  <button id="pc" aria-label="Say hi to the computer">
+    <span id="say" aria-live="polite">Hi, click me.</span>
+    <svg viewBox="0 0 64 64">
+      <rect
+        x="8" y="4" width="48" height="38" rx="5"
+        fill="#e8e4d4" stroke="#333" stroke-width="2"
+      />
+      <rect x="14" y="10" width="36" height="26" rx="2" fill="#2f86f0" />
+      <path
+        d="M23 18v4M41 18v4M24 27q8 7 16 0"
+        stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"
+      />
+      <path
+        d="M6 48h52l4 12H2z"
+        fill="#e8e4d4" stroke="#333" stroke-width="2"
+      />
+    </svg>
+  </button>
+
+  <footer id="task">
+    <button class="gel" id="start" aria-expanded="false">start</button>
+    <div id="tabs"></div>
+    <button class="gel" id="mode">Simple view</button>
+    <b id="clock"></b>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
